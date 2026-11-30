@@ -1,0 +1,11 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+h1{
+    margin-bottom: 15px;
+    border-bottom: 2px solid #b92f2a;
+}
