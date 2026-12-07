@@ -9,96 +9,53 @@
     <link rel="stylesheet" href="./src/css/main.css">
 </head>
 <body>
-    <!-- Cabeçalho -->
-    <header>
-        <h1>Catálogos de filmes</h1>
-    </header>
-    <!-- Conteúdo principal -->
+
+
     <main>
-        <table class="table-main">
-            <tr>
-                <th class="cabeçalho-filme">Cartaz</th>
-                <th class="cabeçalho-filme">Sinópse</th>
-                <th class="cabeçalho-filme">Cartaz</th>
-                <th class="cabeçalho-filme">Cartaz</th>
-            </tr>
 
 
-            <!-- Filme 1 -->
+    <header>
+        <h1>Catálogo de filmes</h1>
 
-            <table>
-                <section>
-                <!-- Cartaz -->
-                    <img src="src/img/aoJYSUEBOS1MYEf4nqjsH0K3PWB.webp" alt="EntrandoNumaGrandeFria">
-                <!-- Filme -->
-                    <h2>Entrando Numa Grande Fria</h2>
-                <!-- Sinópse -->
-                    <p>Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se 
-                    casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.
-                </p>
-                <!-- Atores -->
-                 <tr>
-                    <td>Ben Stiller</td>
-                    <td>Robert de Niro</td>
-                    <td>Ariana Grande</td>
-                 </tr>
+    </header>
+
+        <table>
+            <thead>
+                <th colspan="7">Filmes</th>
+                <tr>
+                    <th class="table-filmes__cabecalho">Filme</th>
+                    <th class="table-filmes__cabecalho">Cartaz</th>
+                    <th class="table-filmes__cabecalho">Sínopse</th>
+                    <th class="table-filmes__cabecalho">Trailer</th>
+                    <th class="table-filmes__cabecalho">Data de lançamento</th>
+                    <th class="table-filmes__cabecalho">Ultima exibição</th>
+                    <th class="table-filmes__cabecalho">Elenco principal</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <!--Filme 1-->
+                    <td>Entrando numa grande fria</td>
+                    <td>
+                    <img src="src/img/aoJYSUEBOS1MYEf4nqjsH0K3PWB.webp" alt="filme-1">
+                    </td>
+                    <td>Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se 
+                        casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.</td>
+                    <td>
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/F_Zr3sb0NwI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td>25/11/2026</td>  
+                    <td>sem data anunciada para a última exibição</td>
+                    <td>
+                        Ben Stiller (Greg Focker), Robert De Niro (Jack Byrnes), Ariana Grande (Olivia Jones )
+                    </td>
                     
-                <!-- Data Lançamento -->
-                    <td>25/11/2026</td>
-                </section>
-            </table>
-
-
-
-
-                <!-- Filme 2 -->
-                
-            
-                <section>
-                    <img src="src/img/k8o9SAPxgSxmMCVhEdwSx3ctmd9.webp" alt="Obsessão">
-                    <h2>Obsessão</h2>
-                    <h2>Sinópse</h2>
-                    <p>Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos. 
-                    Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, 
-                    mas descobre que a consequência é sinistra.
-                </p>
-                    <h2>Atores</h2>
-                    <li>Michael Johnston</li>
-                    <li>Inde Navarrette</li>
-                    <li>Cooper Tomlinson</li>
-                    <h2>Data Lançamento</h2>
-                    <p>14/05/2026</p>
-                </section>
-
-
-                <!-- Filme 3 -->
-            
-            <img src="src/img/m1lky5ftnhLRpkoYWKssH8qvlRU.webp" alt="Jogos Vorazes">
-
-                <section>
-                    <h2>Jogos vorazes (Em chamas)</h2>
-                    <h2>Sinópse</h2>
-                    <p>Após saírem vencedores da última edição dos Jogos Vorazes, as atitudes desafiadoras de Katniss e Peeta acabam inspirando uma rebelião 
-                    contra a opressiva Capital. No entanto, os dois são obrigados a participarem de uma edição especial do torneio, o Massacre Quaternário, 
-                    que acontece apenas a cada 25 anos, e reúne vencedores das edições anteriores.
-                </p>
-                    <h2>Atores</h2>
-                    <li>Jennifer Lawrence</li>
-                    <li>Josh Hutcherson</li>
-                    <li>Woody Harrelson</li>
-
-                    <h2>Data Lançamento</h2>
-                    <p>15/11/2013</p>
-                </section>
-      
-
-
+                </tr>
+            </tr>
+        </tbody>
+    </table>    
     </main>
-    <!-- rodape -->
-    <footer></footer>
-     
-        
 
-    
 </body>
 </html>
