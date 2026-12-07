@@ -9,3 +9,65 @@ h1{
     margin-bottom: 15px;
     border-bottom: 2px solid #b92f2a;
 }
+
+
+.main-content {
+    width: 90%;
+    margin: auto;
+}
+
+.header-title {
+    background-color: #7d11b3;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.table-filmes {
+    width: 100%;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+.table-filmes__title {
+    background-color: #cf81e7;
+    color: rgb(78, 34, 87);
+    padding: 15px;
+    font-size: 22px;
+}
+
+
+/* Cabeçalho das colunas */
+.table-filmes__cabecalho {
+    background-color: #a93fc9;
+    color: rgb(70, 28, 105);
+    padding: 12px;
+}
+
+
+/* Células da tabela */
+.table-filmes td{
+    border: 1px solid #b104f5;
+    padding: 15px;
+    text-align: center;
+}
+
+
+/* Efeito ao passar o mouse */
+.table-filmes tbody tr:hover {
+    background-color: #dddddd;
+}
+
+
+/* Vídeos dos trailers */
+.table-filmes iframe {
+    width: 250px;
+    height: 150px;
+    border: none;
+}
+/* Imagens dos filmes */
+.table-filmes img {
+    width: 150px;
+    height: 250px;
+}
