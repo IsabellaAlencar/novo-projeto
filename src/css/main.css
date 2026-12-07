@@ -11,7 +11,7 @@ h1{
 }
 
 body{
-    background-color: #8ba5fd;
+    background-color: #97a9e5;
 }
 
 
@@ -19,21 +19,25 @@ body{
     background-color: #232472;
     color: #ffffff;
     text-align: center;
-    padding: 20px;
+    padding: 30px;
     margin-bottom: 20px;
+
 }
 
 .table-filmes {
     width: 100%;
-    background-color: #93aef7;
     border-collapse: collapse;
 }
 
 .table-filmes__title {
     background-color: #232472;
     color: #ffffff;
-    padding: 15px;
-    font-size: 22px;
+    padding: 20px;
+    font-size: 30px;
+    width: 100px;
+   
+  
+
 }
 
 
@@ -51,9 +55,15 @@ body{
 }
 
 
+.table-filmes iframe{
+    width: 250px;
+    height: 150px;
+}
+
+
 .table-filmes img {
-    width: 150px;
-    height: 250px;
+    width: 250px;
+    height: 350px;
 }
 
 .table-filmes__lancamento{
@@ -81,17 +91,25 @@ body{
 
 
 .table-filmes__lancamento td{
-    border: 1px solid #26e236;
+    border: 1px solid #27e637;
     padding: 15px;
     text-align: center;
 }
 
 
 .table-filmes__lancamento img {
-    width: 150px;
-    height: 250px;
+    width: 250px;
+    height: 350px;
 
 }
+
+.table-filmes__lancamento iframe{
+    width: 250px;
+    height: 150px;
+
+}
+
+
 
 
 
