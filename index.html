@@ -11,21 +11,21 @@
 <body>
 
 
-    <main class="main-content">
 
 
-    <header header-title>
+    <main>
+    <header class="header-title">
         <h1>Catálogo de filmes</h1>
-
     </header>
 
-        <table>
+        <table class="table-filmes">
             <thead>
-                <th colspan="7">Filmes</th>
+                <th colspan="7" class="table-filmes__title">Filmes</th>
                 <tr>
                     <th class="table-filmes__cabecalho">Filme</th>
                     <th class="table-filmes__cabecalho">Cartaz</th>
                     <th class="table-filmes__cabecalho">Sínopse</th>
+                    <th class="table-filmes__cabecalho">Resenha</th>
                     <th class="table-filmes__cabecalho">Trailer</th>
                     <th class="table-filmes__cabecalho">Data de lançamento</th>
                     <th class="table-filmes__cabecalho">Ultima exibição</th>
@@ -42,6 +42,7 @@
                     </td>
                     <td>Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se 
                         casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.</td>
+                        <td><audio src="src/ttsmaker-file-2026-12-7-14-54-28.mp3"></audio></td>
                     <td>
                         <iframe width="560" height="315" src="https://www.youtube.com/embed/F_Zr3sb0NwI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </td>
@@ -50,52 +51,90 @@
                     <td>
                         Ben Stiller (Greg Focker), Robert De Niro (Jack Byrnes), Ariana Grande (Olivia Jones )
                     </td>
+                </tr>
 
-
-
+                     <tr>
                     <!--Filme 2-->
                     <td>Obsessão</td>
                     <td>
                     <img src="src/img/k8o9SAPxgSxmMCVhEdwSx3ctmd9.webp" alt="filme-2">
                     </td>
-                    <td>Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos.
-                        Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, 
-                        mas descobre que a consequência é sinistra.</td>
+                    <td>Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos. 
+                    Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, 
+                    mas descobre que a consequência é sinistra.
+                    </td>
+                    <td><audio src="src/ttsmaker-file-2026-12-7-14-56-27.mp3"></audio></td>
                     <td>
-                        <iframe width="560" height="315" src="https://www.youtube.com/embed/3z9AHxBH600" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/OYueQyeNgOk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </td>
                     <td>14/05/2026</td>  
-                    <td>Não há uma data oficial divulgada para a última exibição</td>
+                    <td>sem data anunciada para a última exibição</td>
                     <td>
-                        Inde Navarrette  (Nikki Freeman), Michael Johnston (Bear), Cooper Tomlinson (Ian)
+                        Inde Navarrette (Nikki Freeman), Michael Johnston (Bear), Cooper Tomlinson (Ian)
                     </td>
+                </tr>
 
-
-
-
+                     <tr>
                     <!--Filme 3-->
-                    <td>Jogos vorazes (em chamas)</td>
+                    <td>Jogos Vorazes (Em chamas)</td>
                     <td>
                     <img src="src/img/m1lky5ftnhLRpkoYWKssH8qvlRU.webp" alt="filme-3">
                     </td>
                     <td>Após saírem vencedores da última edição dos Jogos Vorazes, as atitudes desafiadoras de Katniss e Peeta acabam inspirando uma rebelião 
                         contra a opressiva Capital. No entanto, os dois são obrigados a participarem de uma edição especial do torneio, o Massacre Quaternário, 
                         que acontece apenas a cada 25 anos, e reúne vencedores das edições anteriores.</td>
+                        
+                        <td><audio src="src/ttsmaker-file-2026-12-7-14-56-27.mp3"></audio></td>
                     <td>
                         <iframe width="560" height="315" src="https://www.youtube.com/embed/8kAC_E0H5nc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </td>
                     <td>15/11/2013</td>  
-                    <td>Não há uma data oficial divulgada para a última exibição</td>
+                    <td>fim de outubro de 2013</td>
                     <td>
-                        Jennifer Lawrence (Katniss Everdeen), Josh Hutcherson (Peeta Mellark), Liam Hemsworth (Gale Hawthorne)
+                        Jennifer Lawrence (Katniss Everdeen), Josh Hutcherson, (Peeta Mellark), Liam Hemsworth (Gale Hawthorne)
                     </td>
+                </tr>      
+            </tbody>
+    </table>
 
 
+
+    <table class="table-filmes__lancamento">
+        <thead>
+                <th colspan="7" class="table-title_lancamento">Lançamentos</th>
+                <tr>
+                    <th class="cabecalho-lancamentos">Filme</th>
+                    <th class="cabecalho-lancamentos">Cartaz</th>
+                    <th class="cabecalho-lancamentos">Sínopse</th>
+                    <th class="cabecalho-lancamentos">Trailer</th>
+                    <th class="cabecalho-lancamentos">Data de lançamento</th>
+                    <th class="cabecalho-lancamentos">Ultima exibição</th>
+                    <th class="cabecalho-lancamentos">Elenco principal</th>
                 </tr>
-            </tr>
-        </tbody>
-    </table>    
-    </main>
+            </thead>
 
+            <tbody>
+                <tr>
+                    <!-- Lançamentos -->
+                    <td>Vingadores (Doutor Destino)</td>
+                    <td>
+                    <img src="src/img/aSzeVbyyU65420A1646YfHcf6Zt.webp" alt="filme-4">
+                    </td>
+                    <td> Destino é a primeira sequência de Vingadores na fase Multiverso e faz parte da fase 6 do Universo Cinematográfico Marvel. 
+                        O quinto longa-metragem dos Vingadores, dirigido pelos irmãos Russo, irá acompanhar os amados heróis, 
+                        mas agora misturando três universos distintos</td>
+                    <td>
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/OCvR-nay2K0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td>16/12/2026</td>  
+                    <td>sem data anunciada para a última exibição</td>
+                    <td>
+                        Robert Downey Jr. (Doutor Destino), Scarlett Johansson (Viúva Negra), Chris Evans (Capitão América)
+                    </td>
+                </tr>
+            </tbody>
+
+    </table>
+    </main>
 </body>
 </html>
